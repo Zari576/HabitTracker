@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Трекер привычек</string>
+
+    <!-- Общие действия -->
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_logout">Выйти</string>
+
+    <!-- Вход и регистрация -->
+    <string name="auth_title">Полезные привычки!</string>
+    <string name="auth_subtitle">Отмечай прогресс каждый день</string>
+    <string name="auth_login_label">Логин:</string>
+    <string name="auth_login_hint">Введите логин</string>
+    <string name="auth_password_label">Пароль:</string>
+    <string name="auth_password_hint">Введите пароль</string>
+    <string name="auth_button_login">Вход</string>
+    <string name="auth_button_register">Регистрация</string>
+    <string name="auth_error_empty">Введите логин и пароль</string>
+    <string name="auth_error_wrong">Неверный логин или пароль</string>
+    <string name="auth_error_short_login">Логин должен быть не короче 3 символов</string>
+    <string name="auth_error_short_password">Пароль должен быть не короче 4 символов</string>
+    <string name="auth_error_login_taken">Этот логин уже занят</string>
+    <string name="auth_registered">Аккаунт создан. Добро пожаловать!</string>
+
+    <!-- Главный экран -->
+    <string name="main_title">Мои привычки</string>
+    <string name="main_today_summary">Сегодня: %1$d из %2$d</string>
+    <string name="main_today_empty">Пока нет привычек</string>
+    <string name="main_empty_title">Здесь пока пусто</string>
+    <string name="main_empty_text">Нажмите «Новая привычка», чтобы добавить первую</string>
+    <string name="main_hint_long_click">Нажмите на привычку, чтобы отметить выполнение. Долгое нажатие — удалить.</string>
+    <string name="main_button_add">Новая привычка</string>
+    <string name="main_button_stats">Статистика</string>
+    <string name="main_button_info">О проекте и авторе</string>
+    <string name="main_button_logout">Выйти из аккаунта</string>
+    <string name="main_logout_title">Выйти из аккаунта?</string>
+    <string name="main_logout_message">Логин: %1$s. Все привычки сохранятся.</string>
+    <string name="delete_habit_title">Удалить привычку?</string>
+    <string name="delete_habit_message">«%1$s» и все её отметки будут удалены.</string>
+    <string name="habit_done_description">Выполнено сегодня. Нажмите, чтобы снять отметку</string>
+    <string name="habit_not_done_description">Не выполнено сегодня. Нажмите, чтобы отметить</string>
+    <string name="streak_none">Нет серии</string>
+    <plurals name="streak_days">
+        <item quantity="one">%d день подряд</item>
+        <item quantity="few">%d дня подряд</item>
+        <item quantity="many">%d дней подряд</item>
+        <item quantity="other">%d дня подряд</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+        <item quantity="other">%d дня</item>
+    </plurals>
+    <string-array name="weekdays_short">
+        <item>Пн</item>
+        <item>Вт</item>
+        <item>Ср</item>
+        <item>Чт</item>
+        <item>Пт</item>
+        <item>Сб</item>
+        <item>Вс</item>
+    </string-array>
+
+    <!-- Добавление привычки -->
+    <string name="add_title">Новая привычка</string>
+    <string name="add_name_label">Название</string>
+    <string name="add_name_hint">Например: Пить воду</string>
+    <string name="add_error_name">Введите название привычки</string>
+    <string name="add_icon_label">Иконка</string>
+    <string name="add_icon_hint">Иконка подбирается по названию, но можно выбрать свою</string>
+    <string name="add_button_save">Сохранить</string>
+    <string name="add_saved">Привычка добавлена</string>
+
+    <!-- Иконки привычек -->
+    <string name="icon_water">Вода</string>
+    <string name="icon_book">Чтение</string>
+    <string name="icon_run">Бег</string>
+    <string name="icon_sport">Спорт</string>
+    <string name="icon_study">Учёба</string>
+    <string name="icon_sleep">Сон</string>
+    <string name="icon_language">Языки</string>
+    <string name="icon_meditation">Спокойствие</string>
+    <string name="icon_money">Экономия</string>
+    <string name="icon_food">Питание</string>
+    <string name="icon_music">Музыка</string>
+    <string name="icon_creativity">Творчество</string>
+    <string name="icon_clean">Уборка</string>
+    <string name="icon_walk">Прогулка</string>
+    <string name="icon_pet">Питомец</string>
+    <string name="icon_phone">Меньше телефона</string>
+    <string name="icon_time">Режим дня</string>
+    <string name="icon_star">Другое</string>
+
+    <!-- Статистика -->
+    <string name="stats_title">Статистика</string>
+    <string name="stats_chip_all">Все привычки</string>
+    <string name="stats_week_label">Неделя</string>
+    <string name="stats_week_value">%1$d%%</string>
+    <string name="stats_week_of">%1$d из %2$d</string>
+    <plurals name="marks_count">
+        <item quantity="one">отметка</item>
+        <item quantity="few">отметки</item>
+        <item quantity="many">отметок</item>
+        <item quantity="other">отметки</item>
+    </plurals>
+    <string name="stats_streak_label">Серия</string>
+    <string name="stats_chart_title">Выполнено за 7 дней</string>
+    <string name="stats_progress_title">Прогресс за неделю</string>
+    <string name="stats_progress_hint">Сколько раз привычка отмечена за последние 7 дней по сравнению с планом</string>
+    <string name="stats_progress_detail">%1$d из %2$d · %3$d%%</string>
+    <string name="stats_empty">Добавьте привычки, чтобы увидеть статистику</string>
+    <string name="stats_button_plan">План на неделю</string>
+
+    <!-- План на неделю -->
+    <string name="plan_title">План на неделю</string>
+    <string name="plan_hint_title">Сколько дней заниматься:</string>
+    <string name="plan_summary">Цель: %1$d отметок за неделю</string>
+    <string name="plan_done">Отметилось за неделю: %1$d</string>
+    <string name="plan_status_done">Выполнено: %1$d из %2$d</string>
+    <string name="plan_hint">Нажимайте «−» и «+», чтобы изменить число дней. Изменения сохраняются сразу.</string>
+    <string name="plan_less">Меньше дней</string>
+    <string name="plan_more">Больше дней</string>
+    <string name="plan_empty">Сначала добавьте хотя бы одну привычку</string>
+
+    <!-- Об авторе -->
+    <string name="about_title">О проекте и авторе</string>
+    <string name="about_author_text">Индивидуальный проект на тему «Трекер привычек» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Знатнов Владислав Алексеевич группы 408-ИС-23. Руководитель проекта Кусков Фёдор Витальевич.</string>
+    <string name="about_app_text">Приложение помогает вырабатывать полезные привычки: пользователь ведёт список привычек, отмечает выполнение каждый день, а приложение считает серию дней подряд и показывает прогресс за неделю. Данные хранятся в базе SQLite.</string>
+    <string name="about_button_back">Назад</string>
+    <string name="about_avatar_description">Фотография автора проекта</string>
+</resources>

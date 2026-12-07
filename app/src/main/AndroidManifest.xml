@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HabitTracker">
+
+        <!-- Главный экран — стартовый. Если пользователь не вошёл, открывает экран входа -->
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Рис. 2. Вход и регистрация -->
+        <activity
+            android:name=".ui.auth.AuthActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Рис. 3. Добавление привычки -->
+        <activity
+            android:name=".ui.addhabit.AddHabitActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Рис. 4. Статистика -->
+        <activity
+            android:name=".ui.stats.StatisticsActivity"
+            android:exported="false" />
+
+        <!-- Рис. 5. План на неделю -->
+        <activity
+            android:name=".ui.plan.PlanActivity"
+            android:exported="false" />
+
+        <!-- Экран с информацией об авторе проекта -->
+        <activity
+            android:name=".ui.about.AboutActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

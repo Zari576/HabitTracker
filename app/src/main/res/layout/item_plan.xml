@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Строка плана: привычка и кнопки «−» / «+» для числа дней в неделю -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_stat_card"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <FrameLayout
+        android:id="@+id/iconContainer"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="@drawable/bg_icon_container">
+
+        <ImageView
+            android:id="@+id/imageIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_habit_star" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            tools:text="Читать книгу" />
+
+        <TextView
+            android:id="@+id/textStatus"
+            style="@style/HabitTracker.Text.Secondary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            tools:text="Выполнено: 2 из 5" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/buttonMinus"
+        style="@style/HabitTracker.Button.Stepper"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:contentDescription="@string/plan_less"
+        android:src="@drawable/ic_remove" />
+
+    <TextView
+        android:id="@+id/textDays"
+        android:layout_width="58dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:text="5 дней" />
+
+    <ImageButton
+        android:id="@+id/buttonPlus"
+        style="@style/HabitTracker.Button.Stepper"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:contentDescription="@string/plan_more"
+        android:src="@drawable/ic_add" />
+</LinearLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета приложения (палитра «Предпринимательской академии») -->
+    <color name="primary">#4D56BC</color>
+    <color name="primary_dark">#29345B</color>
+    <color name="primary_light">#EAECF9</color>
+    <color name="text_primary">#171F29</color>
+    <color name="danger">#CA0F3E</color>
+    <color name="danger_light">#FCE9EE</color>
+
+    <!-- Зелёный — цвет выполненной привычки -->
+    <color name="accent">#22C55E</color>
+    <color name="accent_dark">#16A34A</color>
+    <color name="accent_light">#E8F8EE</color>
+
+    <!-- Фоны и текст -->
+    <color name="background">#F4F6FB</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9AA3B2</color>
+    <color name="stroke">#DCE1EB</color>
+    <color name="dot_empty">#D5DBE6</color>
+    <color name="check_empty">#C3CAD6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="fire">#F97316</color>
+
+    <!-- Полупрозрачные цвета для шапки и эффекта нажатия -->
+    <color name="white_85">#D9FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_15">#26FFFFFF</color>
+    <color name="primary_ripple">#334D56BC</color>
+    <color name="accent_ripple">#3322C55E</color>
+
+    <!-- Цвета иконок привычек -->
+    <color name="icon_water">#0EA5E9</color>
+    <color name="icon_book">#8B5CF6</color>
+    <color name="icon_run">#F97316</color>
+    <color name="icon_sport">#EF4444</color>
+    <color name="icon_study">#4D56BC</color>
+    <color name="icon_sleep">#3B82F6</color>
+    <color name="icon_language">#14B8A6</color>
+    <color name="icon_meditation">#EC4899</color>
+    <color name="icon_money">#16A34A</color>
+    <color name="icon_food">#F59E0B</color>
+    <color name="icon_music">#D946EF</color>
+    <color name="icon_creativity">#FB7185</color>
+    <color name="icon_clean">#06B6D4</color>
+    <color name="icon_walk">#84CC16</color>
+    <color name="icon_pet">#A16207</color>
+    <color name="icon_phone">#64748B</color>
+    <color name="icon_time">#0EA5E9</color>
+    <color name="icon_star">#F59E0B</color>
+</resources>

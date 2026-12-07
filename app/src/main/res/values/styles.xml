@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================== Текст ===================== -->
+
+    <!-- Базовый стиль текста: остальные стили текста наследуют от него -->
+    <style name="HabitTracker.Text" parent="Widget.AppCompat.TextView" />
+
+    <!-- Заголовок в шапке экрана -->
+    <style name="HabitTracker.Text.HeaderTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="HabitTracker.Text.HeaderSubtitle">
+        <item name="android:textColor">@color/white_85</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="HabitTracker.Text.AuthTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Заголовок раздела -->
+    <style name="HabitTracker.Text.Section">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="HabitTracker.Text.CardTitle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Пояснительный текст -->
+    <style name="HabitTracker.Text.Secondary">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Подпись над полем ввода -->
+    <style name="HabitTracker.Text.Label">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="HabitTracker.Text.Error">
+        <item name="android:textColor">@color/danger</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Крупная цифра на карточке статистики -->
+    <style name="HabitTracker.Text.StatValue">
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ===================== Кнопки ===================== -->
+    <!-- Фон кнопок — собственные ShapeDrawable (прямоугольник со скруглением углов).
+         Базовый стиль кнопки от него наследуют основная и второстепенная кнопки -->
+    <style name="HabitTracker.Button" parent="Widget.Material3.Button">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="iconGravity">textStart</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="HabitTracker.Button.Primary">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="iconTint">@color/white</item>
+    </style>
+
+    <style name="HabitTracker.Button.Secondary">
+        <item name="android:background">@drawable/bg_button_secondary</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="iconTint">@color/primary</item>
+    </style>
+
+    <!-- Круглая кнопка с иконкой в шапке экрана -->
+    <style name="HabitTracker.Button.Header" parent="Widget.AppCompat.ImageButton">
+        <item name="android:background">@drawable/bg_header_button</item>
+        <item name="android:tint">@color/white</item>
+    </style>
+
+    <!-- Круглая кнопка «−» / «+» -->
+    <style name="HabitTracker.Button.Stepper" parent="Widget.AppCompat.ImageButton">
+        <item name="android:background">@drawable/bg_stepper_button</item>
+        <item name="android:tint">@color/primary</item>
+    </style>
+
+    <!-- ===================== Поля ввода, фильтры, прогресс ===================== -->
+
+    <style name="HabitTracker.Input" parent="Widget.AppCompat.EditText">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Фильтр-«чип» для выбора привычки: выделенный берёт цвета из селекторов -->
+    <style name="HabitTracker.Chip" parent="Widget.AppCompat.TextView">
+        <item name="android:background">@drawable/bg_chip</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">9dp</item>
+        <item name="android:paddingBottom">9dp</item>
+    </style>
+
+    <style name="HabitTracker.Progress" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:progressDrawable">@drawable/bg_progress_bar</item>
+        <item name="android:max">100</item>
+        <item name="android:progressBackgroundTint">@null</item>
+        <item name="android:progressTint">@null</item>
+    </style>
+</resources>
